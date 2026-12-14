@@ -1,0 +1,43 @@
+@font-face {
+  font-family: myFont; /* set name */
+  src: url(fonts/deltarune.ttf); /* url of the font */
+}
+
+h1, h2, h3, h4, h5, h6, details, summary, p {
+  font-family: myFont; /* use font */
+}
+
+body {
+  background-image: url(backgrounds/bodyBackground.gif);
+  margin: 20px;
+}
+
+#days {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.Background {
+  width: 100px;
+  height: 100px;
+  background-color: #f0f0f0;
+  margin: 5px;
+}
+
+#Background1 {
+    background-image: url(backgrounds/background1.gif);
+}
+#Background2 {
+    background-image: url(backgrounds/background2.gif);
+}
+#Background3 {
+    background-image: url(backgrounds/background3.gif);
+}
+#Background4 {
+    background-image: url(backgrounds/background4.gif);
+}
+#Background5 {
+    background-image: url(backgrounds/background5.gif);
+}
